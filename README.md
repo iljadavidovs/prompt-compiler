@@ -137,6 +137,7 @@ daemon, and MCP server. `web/` is a separate static marketing-site build.
 - [Codex PCR command](docs/CODEX_PCR_COMMAND.md)
 - [Historical v0.1 summary](docs/summaries/SUMMARY_V0_1.md)
 - [Known limitations](docs/KNOWN_LIMITATIONS.md)
+- [Decision-driven compilation (proposed)](docs/DECISION_DRIVEN_COMPILATION.md)
 
 Historical implementation notes describe development-time observations; the dated
 release verification record states which current checks were actually executed.
